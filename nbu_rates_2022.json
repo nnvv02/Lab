@@ -1,0 +1,5842 @@
+[
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.2782,
+    "cc": "USD",
+    "exchangedate": "01.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9226,
+    "cc": "EUR",
+    "exchangedate": "01.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.2782,
+    "cc": "USD",
+    "exchangedate": "02.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9226,
+    "cc": "EUR",
+    "exchangedate": "02.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.2782,
+    "cc": "USD",
+    "exchangedate": "03.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9226,
+    "cc": "EUR",
+    "exchangedate": "03.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.2782,
+    "cc": "USD",
+    "exchangedate": "04.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9226,
+    "cc": "EUR",
+    "exchangedate": "04.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.2976,
+    "cc": "USD",
+    "exchangedate": "05.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7739,
+    "cc": "EUR",
+    "exchangedate": "05.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4551,
+    "cc": "USD",
+    "exchangedate": "06.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.0421,
+    "cc": "EUR",
+    "exchangedate": "06.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4551,
+    "cc": "USD",
+    "exchangedate": "07.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.0421,
+    "cc": "EUR",
+    "exchangedate": "07.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4551,
+    "cc": "USD",
+    "exchangedate": "08.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.0421,
+    "cc": "EUR",
+    "exchangedate": "08.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4551,
+    "cc": "USD",
+    "exchangedate": "09.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.0421,
+    "cc": "EUR",
+    "exchangedate": "09.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4977,
+    "cc": "USD",
+    "exchangedate": "10.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.1095,
+    "cc": "EUR",
+    "exchangedate": "10.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.4998,
+    "cc": "USD",
+    "exchangedate": "11.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.116,
+    "cc": "EUR",
+    "exchangedate": "11.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.5093,
+    "cc": "USD",
+    "exchangedate": "12.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.1722,
+    "cc": "EUR",
+    "exchangedate": "12.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.7073,
+    "cc": "USD",
+    "exchangedate": "13.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.4796,
+    "cc": "EUR",
+    "exchangedate": "13.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.7372,
+    "cc": "USD",
+    "exchangedate": "14.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7813,
+    "cc": "EUR",
+    "exchangedate": "14.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.7372,
+    "cc": "USD",
+    "exchangedate": "15.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7813,
+    "cc": "EUR",
+    "exchangedate": "15.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.7372,
+    "cc": "USD",
+    "exchangedate": "16.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7813,
+    "cc": "EUR",
+    "exchangedate": "16.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.9514,
+    "cc": "USD",
+    "exchangedate": "17.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.989,
+    "cc": "EUR",
+    "exchangedate": "17.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.122,
+    "cc": "USD",
+    "exchangedate": "18.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0577,
+    "cc": "EUR",
+    "exchangedate": "18.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.4101,
+    "cc": "USD",
+    "exchangedate": "19.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3406,
+    "cc": "EUR",
+    "exchangedate": "19.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.4038,
+    "cc": "USD",
+    "exchangedate": "20.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1943,
+    "cc": "EUR",
+    "exchangedate": "20.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3236,
+    "cc": "USD",
+    "exchangedate": "21.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1147,
+    "cc": "EUR",
+    "exchangedate": "21.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3236,
+    "cc": "USD",
+    "exchangedate": "22.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1147,
+    "cc": "EUR",
+    "exchangedate": "22.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3236,
+    "cc": "USD",
+    "exchangedate": "23.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1147,
+    "cc": "EUR",
+    "exchangedate": "23.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3181,
+    "cc": "USD",
+    "exchangedate": "24.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1099,
+    "cc": "EUR",
+    "exchangedate": "24.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3749,
+    "cc": "USD",
+    "exchangedate": "25.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0594,
+    "cc": "EUR",
+    "exchangedate": "25.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.6658,
+    "cc": "USD",
+    "exchangedate": "26.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3021,
+    "cc": "EUR",
+    "exchangedate": "26.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.7984,
+    "cc": "USD",
+    "exchangedate": "27.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.4803,
+    "cc": "EUR",
+    "exchangedate": "27.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.9879,
+    "cc": "USD",
+    "exchangedate": "28.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3432,
+    "cc": "EUR",
+    "exchangedate": "28.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.9879,
+    "cc": "USD",
+    "exchangedate": "29.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3432,
+    "cc": "EUR",
+    "exchangedate": "29.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.9879,
+    "cc": "USD",
+    "exchangedate": "30.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3432,
+    "cc": "EUR",
+    "exchangedate": "30.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.7839,
+    "cc": "USD",
+    "exchangedate": "31.01.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0293,
+    "cc": "EUR",
+    "exchangedate": "31.01.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.4555,
+    "cc": "USD",
+    "exchangedate": "01.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7464,
+    "cc": "EUR",
+    "exchangedate": "01.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.318,
+    "cc": "USD",
+    "exchangedate": "02.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8875,
+    "cc": "EUR",
+    "exchangedate": "02.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3876,
+    "cc": "USD",
+    "exchangedate": "03.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1419,
+    "cc": "EUR",
+    "exchangedate": "03.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.2701,
+    "cc": "USD",
+    "exchangedate": "04.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9198,
+    "cc": "EUR",
+    "exchangedate": "04.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.2701,
+    "cc": "USD",
+    "exchangedate": "05.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9198,
+    "cc": "EUR",
+    "exchangedate": "05.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.2701,
+    "cc": "USD",
+    "exchangedate": "06.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9198,
+    "cc": "EUR",
+    "exchangedate": "06.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.1468,
+    "cc": "USD",
+    "exchangedate": "07.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.2745,
+    "cc": "EUR",
+    "exchangedate": "07.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.9998,
+    "cc": "USD",
+    "exchangedate": "08.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0724,
+    "cc": "EUR",
+    "exchangedate": "08.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.9619,
+    "cc": "USD",
+    "exchangedate": "09.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9255,
+    "cc": "EUR",
+    "exchangedate": "09.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.9795,
+    "cc": "USD",
+    "exchangedate": "10.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.996,
+    "cc": "EUR",
+    "exchangedate": "10.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.8756,
+    "cc": "USD",
+    "exchangedate": "11.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8785,
+    "cc": "EUR",
+    "exchangedate": "11.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.8756,
+    "cc": "USD",
+    "exchangedate": "12.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8785,
+    "cc": "EUR",
+    "exchangedate": "12.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 27.8756,
+    "cc": "USD",
+    "exchangedate": "13.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8785,
+    "cc": "EUR",
+    "exchangedate": "13.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.0346,
+    "cc": "USD",
+    "exchangedate": "14.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9777,
+    "cc": "EUR",
+    "exchangedate": "14.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.5355,
+    "cc": "USD",
+    "exchangedate": "15.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3264,
+    "cc": "EUR",
+    "exchangedate": "15.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.2424,
+    "cc": "USD",
+    "exchangedate": "16.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0283,
+    "cc": "EUR",
+    "exchangedate": "16.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.0943,
+    "cc": "USD",
+    "exchangedate": "17.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.932,
+    "cc": "EUR",
+    "exchangedate": "17.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3,
+    "cc": "USD",
+    "exchangedate": "18.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1969,
+    "cc": "EUR",
+    "exchangedate": "18.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3,
+    "cc": "USD",
+    "exchangedate": "19.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1969,
+    "cc": "EUR",
+    "exchangedate": "19.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3,
+    "cc": "USD",
+    "exchangedate": "20.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1969,
+    "cc": "EUR",
+    "exchangedate": "20.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.3428,
+    "cc": "USD",
+    "exchangedate": "21.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.196,
+    "cc": "EUR",
+    "exchangedate": "21.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.4846,
+    "cc": "USD",
+    "exchangedate": "22.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.2887,
+    "cc": "EUR",
+    "exchangedate": "22.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 28.9877,
+    "cc": "USD",
+    "exchangedate": "23.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.9039,
+    "cc": "EUR",
+    "exchangedate": "23.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "24.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "24.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "25.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "25.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "26.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "26.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "27.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "27.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "28.02.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "28.02.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "01.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "01.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "02.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "02.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "03.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "03.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "04.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "04.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "05.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "05.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "06.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "06.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "07.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "07.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "08.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "08.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "09.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "09.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "10.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "10.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "11.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "11.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "12.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "12.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "13.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "13.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "14.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "14.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "15.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "15.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "16.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "16.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "17.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "17.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "18.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "18.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "19.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "19.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "20.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "20.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "21.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "21.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "22.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 33.1707,
+    "cc": "EUR",
+    "exchangedate": "22.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "23.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.2345,
+    "cc": "EUR",
+    "exchangedate": "23.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "24.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.138,
+    "cc": "EUR",
+    "exchangedate": "24.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "25.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1233,
+    "cc": "EUR",
+    "exchangedate": "25.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "26.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1233,
+    "cc": "EUR",
+    "exchangedate": "26.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "27.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1233,
+    "cc": "EUR",
+    "exchangedate": "27.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "28.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.1936,
+    "cc": "EUR",
+    "exchangedate": "28.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "29.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0707,
+    "cc": "EUR",
+    "exchangedate": "29.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "30.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.4217,
+    "cc": "EUR",
+    "exchangedate": "30.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "31.03.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.5856,
+    "cc": "EUR",
+    "exchangedate": "31.03.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "01.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.4773,
+    "cc": "EUR",
+    "exchangedate": "01.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "02.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.4773,
+    "cc": "EUR",
+    "exchangedate": "02.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "03.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.4773,
+    "cc": "EUR",
+    "exchangedate": "03.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "04.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.3281,
+    "cc": "EUR",
+    "exchangedate": "04.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "05.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.176,
+    "cc": "EUR",
+    "exchangedate": "05.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "06.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 32.0795,
+    "cc": "EUR",
+    "exchangedate": "06.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "07.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9361,
+    "cc": "EUR",
+    "exchangedate": "07.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "08.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9244,
+    "cc": "EUR",
+    "exchangedate": "08.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "09.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9244,
+    "cc": "EUR",
+    "exchangedate": "09.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "10.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.9244,
+    "cc": "EUR",
+    "exchangedate": "10.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "11.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7796,
+    "cc": "EUR",
+    "exchangedate": "11.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "12.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8952,
+    "cc": "EUR",
+    "exchangedate": "12.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "13.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7752,
+    "cc": "EUR",
+    "exchangedate": "13.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "14.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.6874,
+    "cc": "EUR",
+    "exchangedate": "14.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "15.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7957,
+    "cc": "EUR",
+    "exchangedate": "15.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "16.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7957,
+    "cc": "EUR",
+    "exchangedate": "16.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "17.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.7957,
+    "cc": "EUR",
+    "exchangedate": "17.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "18.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8235,
+    "cc": "EUR",
+    "exchangedate": "18.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "19.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.6216,
+    "cc": "EUR",
+    "exchangedate": "19.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "20.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.5792,
+    "cc": "EUR",
+    "exchangedate": "20.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "21.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.6787,
+    "cc": "EUR",
+    "exchangedate": "21.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "22.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8264,
+    "cc": "EUR",
+    "exchangedate": "22.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "23.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8264,
+    "cc": "EUR",
+    "exchangedate": "23.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "24.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.8264,
+    "cc": "EUR",
+    "exchangedate": "24.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "25.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.6567,
+    "cc": "EUR",
+    "exchangedate": "25.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "26.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.4476,
+    "cc": "EUR",
+    "exchangedate": "26.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "27.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.2223,
+    "cc": "EUR",
+    "exchangedate": "27.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "28.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9663,
+    "cc": "EUR",
+    "exchangedate": "28.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "29.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.6869,
+    "cc": "EUR",
+    "exchangedate": "29.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "30.04.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.6869,
+    "cc": "EUR",
+    "exchangedate": "30.04.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "01.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.6869,
+    "cc": "EUR",
+    "exchangedate": "01.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "02.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8478,
+    "cc": "EUR",
+    "exchangedate": "02.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "03.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7659,
+    "cc": "EUR",
+    "exchangedate": "03.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "04.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8288,
+    "cc": "EUR",
+    "exchangedate": "04.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "05.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.801,
+    "cc": "EUR",
+    "exchangedate": "05.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "06.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8595,
+    "cc": "EUR",
+    "exchangedate": "06.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "07.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8595,
+    "cc": "EUR",
+    "exchangedate": "07.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "08.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8595,
+    "cc": "EUR",
+    "exchangedate": "08.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "09.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9063,
+    "cc": "EUR",
+    "exchangedate": "09.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "10.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.861,
+    "cc": "EUR",
+    "exchangedate": "10.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "11.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8727,
+    "cc": "EUR",
+    "exchangedate": "11.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "12.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.8537,
+    "cc": "EUR",
+    "exchangedate": "12.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "13.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4178,
+    "cc": "EUR",
+    "exchangedate": "13.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "14.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4178,
+    "cc": "EUR",
+    "exchangedate": "14.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "15.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4178,
+    "cc": "EUR",
+    "exchangedate": "15.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "16.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.3768,
+    "cc": "EUR",
+    "exchangedate": "16.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "17.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4792,
+    "cc": "EUR",
+    "exchangedate": "17.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "18.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.842,
+    "cc": "EUR",
+    "exchangedate": "18.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "19.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7454,
+    "cc": "EUR",
+    "exchangedate": "19.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "20.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7688,
+    "cc": "EUR",
+    "exchangedate": "20.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "21.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7688,
+    "cc": "EUR",
+    "exchangedate": "21.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "22.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7688,
+    "cc": "EUR",
+    "exchangedate": "22.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "23.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.918,
+    "cc": "EUR",
+    "exchangedate": "23.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "24.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.1784,
+    "cc": "EUR",
+    "exchangedate": "24.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "25.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3437,
+    "cc": "EUR",
+    "exchangedate": "25.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "26.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.1813,
+    "cc": "EUR",
+    "exchangedate": "26.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "27.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3159,
+    "cc": "EUR",
+    "exchangedate": "27.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "28.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3159,
+    "cc": "EUR",
+    "exchangedate": "28.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "29.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3159,
+    "cc": "EUR",
+    "exchangedate": "29.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "30.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3203,
+    "cc": "EUR",
+    "exchangedate": "30.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "31.05.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.5031,
+    "cc": "EUR",
+    "exchangedate": "31.05.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "01.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3364,
+    "cc": "EUR",
+    "exchangedate": "01.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "02.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3247,
+    "cc": "EUR",
+    "exchangedate": "02.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "03.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.2808,
+    "cc": "EUR",
+    "exchangedate": "03.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "04.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.2808,
+    "cc": "EUR",
+    "exchangedate": "04.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "05.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.2808,
+    "cc": "EUR",
+    "exchangedate": "05.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "06.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3876,
+    "cc": "EUR",
+    "exchangedate": "06.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "07.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.389,
+    "cc": "EUR",
+    "exchangedate": "07.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "08.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.1901,
+    "cc": "EUR",
+    "exchangedate": "08.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "09.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.411,
+    "cc": "EUR",
+    "exchangedate": "09.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "10.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3934,
+    "cc": "EUR",
+    "exchangedate": "10.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "11.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3934,
+    "cc": "EUR",
+    "exchangedate": "11.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "12.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 31.3934,
+    "cc": "EUR",
+    "exchangedate": "12.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "13.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9327,
+    "cc": "EUR",
+    "exchangedate": "13.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "14.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.5626,
+    "cc": "EUR",
+    "exchangedate": "14.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "15.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.567,
+    "cc": "EUR",
+    "exchangedate": "15.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "16.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.5962,
+    "cc": "EUR",
+    "exchangedate": "16.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "17.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.3885,
+    "cc": "EUR",
+    "exchangedate": "17.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "18.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.3885,
+    "cc": "EUR",
+    "exchangedate": "18.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "19.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.3885,
+    "cc": "EUR",
+    "exchangedate": "19.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "20.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.6899,
+    "cc": "EUR",
+    "exchangedate": "20.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "21.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7952,
+    "cc": "EUR",
+    "exchangedate": "21.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "22.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.861,
+    "cc": "EUR",
+    "exchangedate": "22.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "23.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7542,
+    "cc": "EUR",
+    "exchangedate": "23.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "24.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7337,
+    "cc": "EUR",
+    "exchangedate": "24.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "25.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7337,
+    "cc": "EUR",
+    "exchangedate": "25.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "26.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7337,
+    "cc": "EUR",
+    "exchangedate": "26.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "27.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7674,
+    "cc": "EUR",
+    "exchangedate": "27.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "28.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9122,
+    "cc": "EUR",
+    "exchangedate": "28.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "29.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.9151,
+    "cc": "EUR",
+    "exchangedate": "29.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "30.06.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.7776,
+    "cc": "EUR",
+    "exchangedate": "30.06.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "01.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4017,
+    "cc": "EUR",
+    "exchangedate": "01.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "02.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4017,
+    "cc": "EUR",
+    "exchangedate": "02.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "03.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.4017,
+    "cc": "EUR",
+    "exchangedate": "03.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "04.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.526,
+    "cc": "EUR",
+    "exchangedate": "04.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "05.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.5816,
+    "cc": "EUR",
+    "exchangedate": "05.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "06.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 30.1135,
+    "cc": "EUR",
+    "exchangedate": "06.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "07.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.8122,
+    "cc": "EUR",
+    "exchangedate": "07.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "08.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.8107,
+    "cc": "EUR",
+    "exchangedate": "08.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "09.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.8107,
+    "cc": "EUR",
+    "exchangedate": "09.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "10.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.8107,
+    "cc": "EUR",
+    "exchangedate": "10.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "11.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.701,
+    "cc": "EUR",
+    "exchangedate": "11.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "12.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.5109,
+    "cc": "EUR",
+    "exchangedate": "12.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "13.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.3675,
+    "cc": "EUR",
+    "exchangedate": "13.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "14.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.4494,
+    "cc": "EUR",
+    "exchangedate": "14.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "15.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.2754,
+    "cc": "EUR",
+    "exchangedate": "15.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "16.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.2754,
+    "cc": "EUR",
+    "exchangedate": "16.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "17.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.2754,
+    "cc": "EUR",
+    "exchangedate": "17.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "18.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.4173,
+    "cc": "EUR",
+    "exchangedate": "18.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "19.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.6645,
+    "cc": "EUR",
+    "exchangedate": "19.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 29.2549,
+    "cc": "USD",
+    "exchangedate": "20.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.998,
+    "cc": "EUR",
+    "exchangedate": "20.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 29.8064,
+    "cc": "EUR",
+    "exchangedate": "21.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2689,
+    "cc": "EUR",
+    "exchangedate": "22.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2689,
+    "cc": "EUR",
+    "exchangedate": "23.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2689,
+    "cc": "EUR",
+    "exchangedate": "24.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2177,
+    "cc": "EUR",
+    "exchangedate": "25.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.4115,
+    "cc": "EUR",
+    "exchangedate": "26.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.0568,
+    "cc": "EUR",
+    "exchangedate": "27.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.1244,
+    "cc": "EUR",
+    "exchangedate": "28.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.9965,
+    "cc": "EUR",
+    "exchangedate": "29.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.9965,
+    "cc": "EUR",
+    "exchangedate": "30.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "31.07.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.9965,
+    "cc": "EUR",
+    "exchangedate": "31.07.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "01.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.3365,
+    "cc": "EUR",
+    "exchangedate": "01.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "02.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.4133,
+    "cc": "EUR",
+    "exchangedate": "02.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "03.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.3804,
+    "cc": "EUR",
+    "exchangedate": "03.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "04.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2488,
+    "cc": "EUR",
+    "exchangedate": "04.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "05.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2104,
+    "cc": "EUR",
+    "exchangedate": "05.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "06.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2104,
+    "cc": "EUR",
+    "exchangedate": "06.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "07.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2104,
+    "cc": "EUR",
+    "exchangedate": "07.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "08.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.417,
+    "cc": "EUR",
+    "exchangedate": "08.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "09.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2963,
+    "cc": "EUR",
+    "exchangedate": "09.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "10.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.3804,
+    "cc": "EUR",
+    "exchangedate": "10.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "11.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.5102,
+    "cc": "EUR",
+    "exchangedate": "11.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "12.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7516,
+    "cc": "EUR",
+    "exchangedate": "12.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "13.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7516,
+    "cc": "EUR",
+    "exchangedate": "13.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "14.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7516,
+    "cc": "EUR",
+    "exchangedate": "14.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "15.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.5943,
+    "cc": "EUR",
+    "exchangedate": "15.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "16.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2817,
+    "cc": "EUR",
+    "exchangedate": "16.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "17.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.033,
+    "cc": "EUR",
+    "exchangedate": "17.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "18.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.1738,
+    "cc": "EUR",
+    "exchangedate": "18.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "19.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2177,
+    "cc": "EUR",
+    "exchangedate": "19.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "20.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2177,
+    "cc": "EUR",
+    "exchangedate": "20.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2177,
+    "cc": "EUR",
+    "exchangedate": "21.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7441,
+    "cc": "EUR",
+    "exchangedate": "22.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5686,
+    "cc": "EUR",
+    "exchangedate": "23.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.298,
+    "cc": "EUR",
+    "exchangedate": "24.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.3053,
+    "cc": "EUR",
+    "exchangedate": "25.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.4808,
+    "cc": "EUR",
+    "exchangedate": "26.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.4808,
+    "cc": "EUR",
+    "exchangedate": "27.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.4808,
+    "cc": "EUR",
+    "exchangedate": "28.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5467,
+    "cc": "EUR",
+    "exchangedate": "29.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.554,
+    "cc": "EUR",
+    "exchangedate": "30.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "31.08.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.6564,
+    "cc": "EUR",
+    "exchangedate": "31.08.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "01.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5704,
+    "cc": "EUR",
+    "exchangedate": "01.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "02.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5832,
+    "cc": "EUR",
+    "exchangedate": "02.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "03.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5832,
+    "cc": "EUR",
+    "exchangedate": "03.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "04.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5832,
+    "cc": "EUR",
+    "exchangedate": "04.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "05.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5339,
+    "cc": "EUR",
+    "exchangedate": "05.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "06.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.2614,
+    "cc": "EUR",
+    "exchangedate": "06.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "07.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.287,
+    "cc": "EUR",
+    "exchangedate": "07.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "08.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.1371,
+    "cc": "EUR",
+    "exchangedate": "08.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "09.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.6491,
+    "cc": "EUR",
+    "exchangedate": "09.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "10.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.6491,
+    "cc": "EUR",
+    "exchangedate": "10.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "11.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.6491,
+    "cc": "EUR",
+    "exchangedate": "11.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "12.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7112,
+    "cc": "EUR",
+    "exchangedate": "12.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "13.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.097,
+    "cc": "EUR",
+    "exchangedate": "13.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "14.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.2159,
+    "cc": "EUR",
+    "exchangedate": "14.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "15.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.543,
+    "cc": "EUR",
+    "exchangedate": "15.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "16.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5137,
+    "cc": "EUR",
+    "exchangedate": "16.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "17.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5137,
+    "cc": "EUR",
+    "exchangedate": "17.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "18.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5137,
+    "cc": "EUR",
+    "exchangedate": "18.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "19.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.4607,
+    "cc": "EUR",
+    "exchangedate": "19.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "20.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5064,
+    "cc": "EUR",
+    "exchangedate": "20.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5247,
+    "cc": "EUR",
+    "exchangedate": "21.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.2084,
+    "cc": "EUR",
+    "exchangedate": "22.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "23.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "24.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "25.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6654,
+    "cc": "EUR",
+    "exchangedate": "26.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.2375,
+    "cc": "EUR",
+    "exchangedate": "27.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.2576,
+    "cc": "EUR",
+    "exchangedate": "28.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 34.9742,
+    "cc": "EUR",
+    "exchangedate": "29.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.09.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5611,
+    "cc": "EUR",
+    "exchangedate": "30.09.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "01.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5611,
+    "cc": "EUR",
+    "exchangedate": "01.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "02.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5611,
+    "cc": "EUR",
+    "exchangedate": "02.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "03.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6361,
+    "cc": "EUR",
+    "exchangedate": "03.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "04.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.7074,
+    "cc": "EUR",
+    "exchangedate": "04.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "05.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.1682,
+    "cc": "EUR",
+    "exchangedate": "05.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "06.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.2157,
+    "cc": "EUR",
+    "exchangedate": "06.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "07.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "07.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "08.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "08.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "09.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0768,
+    "cc": "EUR",
+    "exchangedate": "09.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "10.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.797,
+    "cc": "EUR",
+    "exchangedate": "10.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "11.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.4587,
+    "cc": "EUR",
+    "exchangedate": "11.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "12.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5465,
+    "cc": "EUR",
+    "exchangedate": "12.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "13.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5026,
+    "cc": "EUR",
+    "exchangedate": "13.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "14.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6306,
+    "cc": "EUR",
+    "exchangedate": "14.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "15.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6306,
+    "cc": "EUR",
+    "exchangedate": "15.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "16.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6306,
+    "cc": "EUR",
+    "exchangedate": "16.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "17.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.5337,
+    "cc": "EUR",
+    "exchangedate": "17.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "18.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6196,
+    "cc": "EUR",
+    "exchangedate": "18.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "19.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.9451,
+    "cc": "EUR",
+    "exchangedate": "19.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "20.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.7623,
+    "cc": "EUR",
+    "exchangedate": "20.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.8866,
+    "cc": "EUR",
+    "exchangedate": "21.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.8866,
+    "cc": "EUR",
+    "exchangedate": "22.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.8866,
+    "cc": "EUR",
+    "exchangedate": "23.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6379,
+    "cc": "EUR",
+    "exchangedate": "24.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.9579,
+    "cc": "EUR",
+    "exchangedate": "25.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.0804,
+    "cc": "EUR",
+    "exchangedate": "26.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.6417,
+    "cc": "EUR",
+    "exchangedate": "27.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7386,
+    "cc": "EUR",
+    "exchangedate": "28.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7386,
+    "cc": "EUR",
+    "exchangedate": "29.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7386,
+    "cc": "EUR",
+    "exchangedate": "30.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "31.10.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.4095,
+    "cc": "EUR",
+    "exchangedate": "31.10.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "01.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.2377,
+    "cc": "EUR",
+    "exchangedate": "01.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "02.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.3474,
+    "cc": "EUR",
+    "exchangedate": "02.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "03.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.2194,
+    "cc": "EUR",
+    "exchangedate": "03.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "04.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6288,
+    "cc": "EUR",
+    "exchangedate": "04.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "05.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6288,
+    "cc": "EUR",
+    "exchangedate": "05.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "06.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.6288,
+    "cc": "EUR",
+    "exchangedate": "06.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "07.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 35.9817,
+    "cc": "EUR",
+    "exchangedate": "07.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "08.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5083,
+    "cc": "EUR",
+    "exchangedate": "08.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "09.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.5375,
+    "cc": "EUR",
+    "exchangedate": "09.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "10.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.7496,
+    "cc": "EUR",
+    "exchangedate": "10.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "11.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.3821,
+    "cc": "EUR",
+    "exchangedate": "11.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "12.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.3821,
+    "cc": "EUR",
+    "exchangedate": "12.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "13.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 36.3821,
+    "cc": "EUR",
+    "exchangedate": "13.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "14.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7022,
+    "cc": "EUR",
+    "exchangedate": "14.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "15.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7626,
+    "cc": "EUR",
+    "exchangedate": "15.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "16.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.0588,
+    "cc": "EUR",
+    "exchangedate": "16.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "17.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.0935,
+    "cc": "EUR",
+    "exchangedate": "17.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "18.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7681,
+    "cc": "EUR",
+    "exchangedate": "18.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "19.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7681,
+    "cc": "EUR",
+    "exchangedate": "19.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "20.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7681,
+    "cc": "EUR",
+    "exchangedate": "20.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.8906,
+    "cc": "EUR",
+    "exchangedate": "21.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.4481,
+    "cc": "EUR",
+    "exchangedate": "22.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.5541,
+    "cc": "EUR",
+    "exchangedate": "23.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.7461,
+    "cc": "EUR",
+    "exchangedate": "24.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.0716,
+    "cc": "EUR",
+    "exchangedate": "25.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.0716,
+    "cc": "EUR",
+    "exchangedate": "26.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.0716,
+    "cc": "EUR",
+    "exchangedate": "27.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.96,
+    "cc": "EUR",
+    "exchangedate": "28.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.302,
+    "cc": "EUR",
+    "exchangedate": "29.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.11.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.9344,
+    "cc": "EUR",
+    "exchangedate": "30.11.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "01.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 37.9198,
+    "cc": "EUR",
+    "exchangedate": "01.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "02.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.205,
+    "cc": "EUR",
+    "exchangedate": "02.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "03.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.205,
+    "cc": "EUR",
+    "exchangedate": "03.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "04.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.205,
+    "cc": "EUR",
+    "exchangedate": "04.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "05.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.5396,
+    "cc": "EUR",
+    "exchangedate": "05.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "06.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.7353,
+    "cc": "EUR",
+    "exchangedate": "06.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "07.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.4866,
+    "cc": "EUR",
+    "exchangedate": "07.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "08.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.5232,
+    "cc": "EUR",
+    "exchangedate": "08.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "09.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.4629,
+    "cc": "EUR",
+    "exchangedate": "09.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "10.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.4629,
+    "cc": "EUR",
+    "exchangedate": "10.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "11.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.4629,
+    "cc": "EUR",
+    "exchangedate": "11.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "12.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.6,
+    "cc": "EUR",
+    "exchangedate": "12.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "13.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.6,
+    "cc": "EUR",
+    "exchangedate": "13.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "14.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.578,
+    "cc": "EUR",
+    "exchangedate": "14.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "15.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.9273,
+    "cc": "EUR",
+    "exchangedate": "15.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "16.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8541,
+    "cc": "EUR",
+    "exchangedate": "16.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "17.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8541,
+    "cc": "EUR",
+    "exchangedate": "17.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "18.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8541,
+    "cc": "EUR",
+    "exchangedate": "18.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "19.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8377,
+    "cc": "EUR",
+    "exchangedate": "19.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "20.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.7865,
+    "cc": "EUR",
+    "exchangedate": "20.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "21.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8121,
+    "cc": "EUR",
+    "exchangedate": "21.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "22.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8706,
+    "cc": "EUR",
+    "exchangedate": "22.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "23.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8962,
+    "cc": "EUR",
+    "exchangedate": "23.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "24.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8962,
+    "cc": "EUR",
+    "exchangedate": "24.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "25.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8962,
+    "cc": "EUR",
+    "exchangedate": "25.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "26.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.834,
+    "cc": "EUR",
+    "exchangedate": "26.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "27.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8432,
+    "cc": "EUR",
+    "exchangedate": "27.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "28.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.8852,
+    "cc": "EUR",
+    "exchangedate": "28.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "29.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.9437,
+    "cc": "EUR",
+    "exchangedate": "29.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "30.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.951,
+    "cc": "EUR",
+    "exchangedate": "30.12.2022",
+    "special": null
+  },
+  {
+    "r030": 840,
+    "txt": "Долар США",
+    "rate": 36.5686,
+    "cc": "USD",
+    "exchangedate": "31.12.2022",
+    "special": null
+  },
+  {
+    "r030": 978,
+    "txt": "Євро",
+    "rate": 38.951,
+    "cc": "EUR",
+    "exchangedate": "31.12.2022",
+    "special": null
+  }
+]
